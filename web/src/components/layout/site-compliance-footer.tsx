@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { cn } from "@/lib/utils";
 import { useAppearanceStore } from "@/stores/use-appearance-store";
 
-const MIIT_FILING_URL = "https://beian.miit.gov.cn/";
+export const MIIT_FILING_URL = "https://beian.miit.gov.cn/";
 
 export function SiteComplianceFooter({ className, variant = "default" }: { className?: string; variant?: "default" | "auth" }) {
     const { t } = useTranslation();

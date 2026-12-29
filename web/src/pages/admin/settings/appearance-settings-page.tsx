@@ -755,7 +755,7 @@ export default function AppearanceSettingsPage() {
                                             <div className="admin-appearance-logo-frame-option">
                                                 <div className="admin-appearance-logo-frame-copy">
                                                     <strong>在首页底部显示备案号</strong>
-                                                    <p id="appearance-icp-help">启用后，备案号会显示在登录、注册和找回密码页底部，并链接至 https://beian.miit.gov.cn/ 供公众查询。</p>
+                                                    <p id="appearance-icp-help">启用后，备案号会显示在创作首页、欢迎页以及登录、注册和找回密码页底部，并链接至 https://beian.miit.gov.cn/ 供公众查询。</p>
                                                 </div>
                                                 <div className="admin-appearance-logo-frame-control">
                                                     <span>{icpFilingEnabled ? "已显示" : "未显示"}</span>

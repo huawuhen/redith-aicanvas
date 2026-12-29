@@ -688,10 +688,21 @@ body:has(.welcome-page) {
     font-size: 14px;
     font-weight: 500;
 }
-.welcome-footer a:last-child {
+.welcome-footer-links {
     display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+}
+.welcome-footer-links a {
+    display: inline-flex;
     gap: 4px;
     align-items: center;
+    color: inherit;
+}
+.welcome-footer-links a:hover,
+.welcome-footer-links a:focus-visible {
+    color: var(--welcome-paper);
 }
 .welcome-film-dialog {
     border: 0;

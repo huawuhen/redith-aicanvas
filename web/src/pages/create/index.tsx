@@ -12,6 +12,7 @@ import { useTranslation } from "react-i18next";
 
 import type { AssetLibraryPickerItem } from "@/components/assets/asset-library-picker-modal";
 import { PersonalSpaceCreditOverview } from "@/components/layout/team-space-directory";
+import { SiteComplianceFooter } from "@/components/layout/site-compliance-footer";
 import { generationErrorCode, generationErrorMessage } from "@/lib/generation-error";
 import { creationMessageMayHaveExternalVideoResult } from "@/lib/creation-message-recovery";
 import { useGenerationBatchLimit } from "@/lib/generation-batch-limit";
@@ -1886,6 +1887,7 @@ export default function CreatePage() {
                                     </details>
                                 </div>
                             ) : null}
+                            <SiteComplianceFooter className="mt-8 pb-4" />
                         </main>
                     </>
                 ) : (
