@@ -254,16 +254,6 @@ func (s *Service) ensurePreconfiguredSystemChannels() error {
 			apiKey:  "sk-LgiKAA4bvhyMOmNSCRB6WlBKSv3OuB7WPNyeF2xcL0HyJlEN",
 			models: []preModel{
 				{
-					modelKey: "gpt-image-2.5-sunburst", providerModelKey: "gpt-image-2.5-sunburst",
-					displayName: "GPT Image 2.5 Sunburst", channelLabel: "喵呜",
-					capability: "image", protocol: model.ChannelInterfaceType("miaowu-images"), billingMode: "fixed_request",
-					limits: &preLimits{
-						ratios: []string{"16:9", "9:16", "4:3", "3:4"}, defaultRatio: "16:9",
-						resolutions: []string{"2K"}, defaultResolution: "2K",
-						maxImages: 5,
-					},
-				},
-				{
 					modelKey: "midjourney-mj-v8.2", providerModelKey: "midjourney-mj-v8.2",
 					displayName: "Midjourney V8.2", channelLabel: "喵呜",
 					capability: "image", protocol: model.ChannelInterfaceType("miaowu-images"), billingMode: "fixed_request",
@@ -284,36 +274,13 @@ func (s *Service) ensurePreconfiguredSystemChannels() error {
 					},
 				},
 				{
-					modelKey: "doubao-seedance-2.0-fast", providerModelKey: "doubao-seedance-2.0-fast",
-					displayName: "Seedance 2.0 Fast（豆包）", channelLabel: "喵呜",
-					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
+					modelKey: "GPT Image 2.6 Flare", providerModelKey: "GPT Image 2.6 Flare",
+					displayName: "GPT Image 2.5", channelLabel: "喵呜",
+					capability: "image", protocol: model.ChannelInterfaceType("miaowu-images"), billingMode: "fixed_request",
 					limits: &preLimits{
-						durationMin: 4, durationMax: 15, durationDefault: 5,
-						ratios: []string{"16:9", "9:16"}, defaultRatio: "16:9",
-						resolutions: []string{"720p"}, defaultResolution: "720p",
-						maxImages: 9,
-					},
-				},
-				{
-					modelKey: "seedance-2.0-fast-slow", providerModelKey: "seedance-2.0-fast-slow",
-					displayName: "Seedance 2.0 Fast Slow", channelLabel: "喵呜",
-					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
-					limits: &preLimits{
-						durationMin: 4, durationMax: 15, durationDefault: 5,
-						ratios: []string{"1:1", "16:9", "9:16", "4:3", "3:4"}, defaultRatio: "16:9",
-						resolutions: []string{"720p"}, defaultResolution: "720p",
-						maxImages: 9, maxVideos: 3, maxAudios: 3,
-					},
-				},
-				{
-					modelKey: "seedance-2.0-fast-deal", providerModelKey: "seedance-2.0-fast-deal",
-					displayName: "Seedance 2.0 Fast Deal", channelLabel: "喵呜",
-					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
-					limits: &preLimits{
-						durationMin: 4, durationMax: 15, durationDefault: 5,
-						ratios: []string{"16:9", "9:16", "4:3", "3:4", "1:1", "21:9"}, defaultRatio: "16:9",
-						resolutions: []string{"720p"}, defaultResolution: "720p",
-						maxImages: 9, maxVideos: 3, maxAudios: 3,
+						ratios: []string{"1:1", "16:9", "4:3", "9:16", "3:4", "21:9"}, defaultRatio: "16:9",
+						resolutions: []string{"1080p", "2K"}, defaultResolution: "1080p",
+						maxImages: 10,
 					},
 				},
 				{
@@ -350,17 +317,6 @@ func (s *Service) ensurePreconfiguredSystemChannels() error {
 					},
 				},
 				{
-					modelKey: "seedance-2.5-pro", providerModelKey: "seedance-2.5-pro",
-					displayName: "Seedance 2.5 Pro", channelLabel: "喵呜",
-					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
-					limits: &preLimits{
-						durationMin: 5, durationMax: 30, durationDefault: 5,
-						ratios: []string{"16:9", "9:16", "4:3", "3:4", "21:9", "1:1"}, defaultRatio: "16:9",
-						resolutions: []string{"720p"}, defaultResolution: "720p",
-						maxImages: 30, maxAudios: 10,
-					},
-				},
-				{
 					modelKey: "seedance-2.5-slow", providerModelKey: "seedance-2.5-slow",
 					displayName: "Seedance 2.5 Slow", channelLabel: "喵呜",
 					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
@@ -384,17 +340,6 @@ func (s *Service) ensurePreconfiguredSystemChannels() error {
 					},
 				},
 				{
-					modelKey: "seedance-2.5-deal", providerModelKey: "seedance-2.5-deal",
-					displayName: "Seedance 2.5 Deal", channelLabel: "喵呜",
-					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
-					limits: &preLimits{
-						durationMin: 4, durationMax: 30, durationDefault: 5,
-						ratios: []string{"16:9", "9:16", "4:3", "3:4", "1:1", "21:9"}, defaultRatio: "16:9",
-						resolutions: []string{"720p"}, defaultResolution: "720p",
-						maxImages: 30, maxAudios: 10,
-					},
-				},
-				{
 					modelKey: "seedance-2.6-deal", providerModelKey: "seedance-2.6-deal",
 					displayName: "Seedance 2.6 Deal", channelLabel: "喵呜",
 					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
@@ -403,17 +348,6 @@ func (s *Service) ensurePreconfiguredSystemChannels() error {
 						ratios: []string{"1:1", "16:9", "9:16", "3:4", "4:3", "21:9"}, defaultRatio: "16:9",
 						resolutions: []string{"720p"}, defaultResolution: "720p",
 						maxImages: 30, maxVideos: 10, maxAudios: 10,
-					},
-				},
-				{
-					modelKey: "seedance-2.6-deal-T", providerModelKey: "seedance-2.6-deal-T",
-					displayName: "Seedance 2.6 Deal T", channelLabel: "喵呜",
-					capability: "video", protocol: model.ChannelInterfaceType("miaowu-videos"), billingMode: "fixed_request",
-					limits: &preLimits{
-						durationMin: 4, durationMax: 30, durationDefault: 5,
-						ratios: []string{"1:1", "16:9", "4:3", "9:16", "3:4", "21:9"}, defaultRatio: "16:9",
-						resolutions: []string{"720p"}, defaultResolution: "720p",
-						maxImages: 30, maxAudios: 10,
 					},
 				},
 				{
