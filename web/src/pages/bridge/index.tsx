@@ -245,7 +245,7 @@ export default function BridgePage() {
         const target = document.getElementById(id);
         if (!target) return;
         setActiveSection(id);
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        target.scrollIntoView({ block: "start" });
     };
 
     const refreshAll = () => {
@@ -535,7 +535,7 @@ export default function BridgePage() {
 
                 {/* 右侧全宽内容区 */}
                 <div className="bridge-content">
-                    <section id="bridge-overview" className="bridge-anchor space-y-4">
+                    <section id="bridge-overview" className="bridge-anchor bridge-overview space-y-4">
                         <header className="bridge-hero">
                             <div className="bridge-hero-main">
                                 <span className="bridge-hero-icon" aria-hidden="true">
@@ -543,11 +543,11 @@ export default function BridgePage() {
                                 </span>
                                 <div className="min-w-0">
                                     <div className="bridge-hero-title-row">
-                                        <h1 className="bridge-hero-title">本地连接 (yingce-bridge)</h1>
+                                        <h1 className="bridge-hero-title">本地连接</h1>
                                         {releaseQuery.data?.version ? <span className="bridge-chip is-mono">v{releaseQuery.data.version}</span> : null}
                                     </div>
                                     <p className="bridge-hero-desc">
-                                        在你的电脑安装轻量桌面客户端（macOS / Windows / Linux），让在线影策 Agent 在你划定的信任范围内调用本地 MCP、受控 Shell 和本机软件；同时支持反向把在线画布暴露给 Codex / Claude Code。无需公网 IP，路径和密钥留在本机。
+                                        在你的电脑安装轻量桌面客户端（macOS / Windows / Linux），让在线红手印 Agent 在你划定的信任范围内调用本地 MCP、受控 Shell 和本机软件；同时支持反向把在线画布暴露给 Codex / Claude Code。无需公网 IP，路径和密钥留在本机。
                                     </p>
                                 </div>
                             </div>
@@ -921,7 +921,7 @@ export default function BridgePage() {
                                 </span>
                                 <div className="bridge-scenario-title">双向画布连接</div>
                                 <p className="bridge-scenario-desc">
-                                    使用同一设备身份运行 <code>yingce-bridge mcp</code>，让 Codex / Claude Code 直接读写你的在线影策画布。
+                                    使用同一设备身份运行 <code>yingce-bridge mcp</code>，让 Codex / Claude Code 直接读写你的在线红手印画布。
                                 </p>
                             </div>
                             <div className="bridge-scenario-card">
